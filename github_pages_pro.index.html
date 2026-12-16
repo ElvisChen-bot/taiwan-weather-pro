@@ -1,0 +1,64 @@
+# 🚀 如何將「台灣氣象穿搭通 Pro」放到 GitHub（免費變成專屬網站與手機 App）
+
+因為這個氣象通是**單一 HTML 檔案**，您完全不需要安裝任何開發軟體或輸入程式碼指令，只要透過 **GitHub 網頁版 + GitHub Pages**，大約 **3 分鐘**就能免費上架，並獲得專屬的 `https://` 網址！
+
+> 💡 **上架到 GitHub Pages 的額外好處**：因為會自動提供安全的 **HTTPS** 網址，手機開啟時就能正常授權 **GPS 精準定位**，也能直接「加入主畫面」當作獨立 App 使用。
+
+---
+
+## 步驟一：儲存並將檔案改名為 `index.html`
+
+1. 將右側編輯器中的完整程式碼複製下來（或直接匯出／下載成 HTML 檔）。
+2. 在電腦上將檔案重新命名為 **`index.html`**。
+   * ⚠️ **注意**：檔名必須是全小寫的 `index.html`，GitHub Pages 才會把它當成網站首頁自動開啟。
+
+---
+
+## 步驟二：在 GitHub 建立新的儲存庫 (Repository)
+
+1. 前往 [GitHub](https://github.com/) 並登入帳號（若沒有帳號可免費註冊）。
+2. 點擊畫面右上角的 **`+`** 號，選擇 **`New repository`**。
+3. 填寫以下資訊：
+   * **Repository name**（專案名稱）：輸入英文名稱，例如 `taiwan-weather-pro`（這會成為您網址的一部分）。
+   * **權限選擇**：務必選擇 **`Public`**（公開），免費版 GitHub Pages 需要設為公開才能發布。
+4. 其餘保持預設，點擊最下方的綠色按鈕 **`Create repository`**。
+
+---
+
+## 步驟三：上傳 `index.html`
+
+1. 建立完成後，在畫面中間找到並點擊藍字連結 **`uploading an existing file`**。
+   * *(如果沒看到，可點擊右上方的 `Add file` → `Upload files`)*
+2. 將剛剛準備好的 **`index.html`** 直接拖曳到虛線框內上傳。
+3. 捲動到頁面最下方，點擊綠色按鈕 **`Commit changes`** 確認儲存。
+
+---
+
+## 步驟四：開啟 GitHub Pages（產生網站網址）
+
+1. 在專案頁面最上方，點擊 **`Settings`**（設定）分頁。
+2. 在左側選單找到並點擊 **`Pages`**。
+3. 在右側 **Build and deployment** 區塊中：
+   * **Source** 保持 `Deploy from a branch`。
+   * **Branch** 將 `None` 改選為 **`main`**，旁邊的資料夾保持 **`/ (root)`**。
+4. 點擊 **`Save`** 儲存。
+
+---
+
+## 步驟五：取得網址並在手機安裝成 App！
+
+1. 等待約 **1～2 分鐘**後重新整理 `Pages` 設定頁面。
+2. 頁面上方會出現提示：`Your site is live at ...`，網址格式如下：
+   ```text
+   https://您的GitHub帳號.github.io/taiwan-weather-pro/
+   ```
+3. 用手機開啟這個網址，點擊右上角的 **`📲 安裝 App`**（或瀏覽器的「加入主畫面」），就能像原生 App 一樣隨時查看天氣、自動 GPS 定位並接收天氣提醒！
+
+---
+
+## 🛠️ 日後如何更新氣象通？
+
+如果您之後在這裡請我新增了新功能，想要更新到 GitHub 上，只需要：
+1. 回到您的 GitHub 專案頁面，點擊 **`Add file`** → **`Upload files`**。
+2. 直接把新的 **`index.html`** 拖曳進去（它會自動覆蓋舊版）。
+3. 點擊 **`Commit changes`**，等 1 分鐘左右網站就會自動更新完成了！
